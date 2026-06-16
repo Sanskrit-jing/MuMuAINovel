@@ -27,6 +27,7 @@ import AuthCallback from './pages/AuthCallback';
 import ProtectedRoute from './components/ProtectedRoute';
 import AppFooter from './components/AppFooter';
 import SpringFestival from './components/SpringFestival';
+import GlobalAIAssistantHost from './components/GlobalAIAssistantHost';
 import './App.css';
 
 function App() {
@@ -71,6 +72,7 @@ function App() {
             {/* <Route path="polish" element={<Polish />} /> */}
           </Route>
         </Routes>
+        <GlobalAIAssistantHost />
       </BrowserRouter>
     </>
   );

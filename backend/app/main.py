@@ -130,7 +130,8 @@ from app.api import (
     wizard_stream, relationships, organizations,
     auth, users, settings, writing_styles, memories,
     mcp_plugins, admin, inspiration, prompt_templates,
-    changelog, careers, foreshadows, prompt_workshop, book_import
+    changelog, careers, foreshadows, prompt_workshop, book_import,
+    ai_assistant
 )
 
 app.include_router(auth.router, prefix="/api")
@@ -155,6 +156,7 @@ app.include_router(prompt_templates.router, prefix="/api")  # 提示词模板管
 app.include_router(changelog.router, prefix="/api")  # 更新日志API
 app.include_router(prompt_workshop.router, prefix="/api")  # 提示词工坊API
 app.include_router(book_import.router, prefix="/api")  # 拆书导入API
+app.include_router(ai_assistant.router, prefix="/api")  # 全局AI助手API
 
 static_dir = Path(__file__).parent.parent / "static"
 if static_dir.exists():
